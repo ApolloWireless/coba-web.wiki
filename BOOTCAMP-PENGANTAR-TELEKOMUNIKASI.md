@@ -1,5 +1,3 @@
-#CATATAN BOOTCAMP PENGANTAR TELEKOMUNIKASI
-
 ##biner
 Ialah bilangan berbasi 0 dan 1, biasa digunakan alan komputasi dan system digital (laptop dll)
 decimal bilangan berbasil 0-9 , biasa digunakan alam kehidupan sehari hari
